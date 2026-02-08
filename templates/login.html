@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}
+{{ _('Вход') }}
+{% endblock %}
+
+{% block header %}
+<h2>{{ _('Вход') }}</h2>
+{% endblock %}
+
+{% block content %}
+<form action="/login" method="post" class="main-form">
+    {{ form.csrf_token }}
+    <div>
+        {{ form.email.label }}
+        {{ form.email(size=20, class_='form-control') }}
+    </div>
+    <div>
+        {{ form.password.label }}
+        {{ form.password(size=20, class_='form-control') }}
+    </div>
+    <div>
+        {{ form.recaptcha }}
+    </div>
+    <button type="submit" id="submitButton" disabled>{{ _('Войти') }}</button>
+</form>
+<hr>
+<p class="block">{{ _('Нет аккаунта?') }} <a href="/register">{{ _('Зарегистрироваться') }}</a></p>
+<p class="block">{{ _('Забыли пароль?') }} <a href="/reset_password">{{ _('Сбросить пароль') }}</a></p>
+{% endblock %}

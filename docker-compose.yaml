@@ -1,0 +1,14 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: ./dockerfile-web
+    ports:
+      - "1000:1000"
+    restart: always
+
+  bot:
+    build:
+      context: .
+      dockerfile: ./dockerfile-bot
+    restart: always

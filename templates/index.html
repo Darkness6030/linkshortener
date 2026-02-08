@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block title %}
+{{ _('Сокращение ссылок') }}
+{% endblock %}
+
+{% block header %}
+<h2>{{ _('Сокращение ссылок') }}</h2>
+{% endblock %}
+
+{% block content %}
+<form action="/shorten" method="post" class="main-form">
+    <label for="url">{{ _('Введите вашу ссылку:') }}</label>
+    <input type="url" id="url" name="url" placeholder="https://example.com" required>
+
+    <label>{{ _('Выберите домен:') }}</label>
+    <div class="domains-block">
+        {% for domain in available_domains %}
+        <input type="radio" id="{{ domain }}" value="{{ domain }}" name="domain" {{ 'checked' if loop.first else '' }} required>
+        <label for="{{ domain }}">{{ domain }}</label>
+        {% endfor %}
+    </div>
+
+    <button type="submit">{{ _('Сократить') }}</button>
+</form>
+{% if created_links %}
+<hr>
+
+<div class="link-blocks">
+    {% for link in created_links %}
+    <div class="link-block">
+        <a href="{{ link.short_url }}" title="{{ link.short_url }}" class="link">{{ link.short_url }}</a>
+        <a href="{{ link.original_url }}" title="{{ link.original_url }}" class="link original-link">{{
+            link.original_url
+            }}</a>
+
+        <div class="button-container">
+            <button onclick="copyToClipboard('{{ link.short_url }}')" class="link-button">➕</button>
+            <form action="/delete" method="post">
+                <input type="hidden" name="link_id" value="{{ link.id }}">
+                <button type="submit" class="link-button">❌️</button>
+            </form>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+
+{% endif %}
+<hr>
+<p class="block">{{ _('%(links_amount)s / %(links_limit)s созданных ссылок',
+    links_amount=links_amount,
+    links_limit=links_limit) }}</p>
+
+<div id="copy-popup">{{ _('Ссылка скопирована в буфер обмена') }}</div>
+{% endblock %}

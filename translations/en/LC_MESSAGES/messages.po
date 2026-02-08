@@ -1,0 +1,281 @@
+# English translations for PROJECT.
+# Copyright (C) 2024 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2024-05-12 20:53+0300\n"
+"PO-Revision-Date: 2024-04-28 23:07+0300\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: en\n"
+"Language-Team: en <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.14.0\n"
+
+#: bot.py:56
+msgid "Необходимо ввести валидную ссылку!"
+msgstr "You must enter a valid link!"
+
+#: bot.py:63
+msgid "Отлично! Теперь выбери один из доступных доменов для сокращения:"
+msgstr "Nice! Now select one of the available domains to shorten:"
+
+#: bot.py:86
+msgid ""
+"Успешно!\n"
+"Сокращённая ссылка: {short_url}"
+msgstr ""
+"Success!\n"
+"Shortened link: {short_url}\n"
+
+#: bot.py:91 web.py:291
+msgid "Превышен лимит созданных ссылок! Удали старые, чтобы создать ещё!"
+msgstr ""
+"The limit of created links has been exceeded! Delete old ones to create "
+"more!"
+
+#: bot.py:94 bot.py:138 bot.py:185 bot.py:221 bot.py:251 bot.py:278 bot.py:302
+msgid "Внутренняя ошибка API, попробуй позже!"
+msgstr "Internal API error, try again later!"
+
+#: bot.py:100
+msgid "Необходимо ввести валидную почту!"
+msgstr "You must enter a valid email!"
+
+#: bot.py:106
+msgid "Отлично! Теперь введи пароль от своего аккаунта!"
+msgstr "Nice! Now enter your account password!"
+
+#: bot.py:125
+msgid "Успешно! Теперь твой аккаунт привязан к {email}!"
+msgstr "Success! Your account is now linked to {email}!"
+
+#: bot.py:130 web.py:221
+msgid "Неверные данные для входа!"
+msgstr "Invalid login credentials!"
+
+#: bot.py:134
+msgid "Твой аккаунт уже привязан к аккаунту сайта! Сначала отвяжи его!"
+msgstr "Your account is already linked to the site account! Unlink it first!"
+
+#: bot.py:145
+msgid "Добро пожаловать!"
+msgstr "Welcome!"
+
+#: bot.py:148
+msgid "Открыть меню"
+msgstr "Open menu"
+
+#: bot.py:170
+msgid ""
+"Привязанный аккаунт: {email}\n"
+"Всего сокращений: {links_amount}/{links_limit}"
+msgstr ""
+"Linked account: {email}\n"
+"Total shortenings: {links_amount}/{links_limit}"
+
+#: bot.py:171
+msgid "Нет"
+msgstr "None"
+
+#: bot.py:176
+msgid "Сократить ссылку"
+msgstr "Shorten link"
+
+#: bot.py:177
+msgid "Привязать аккаунт"
+msgstr "Link account"
+
+#: bot.py:179
+msgid "Отвязать аккаунт"
+msgstr "Unlink account"
+
+#: bot.py:180
+msgid "Созданные ссылки"
+msgstr "Created links"
+
+#: bot.py:192
+msgid "Напиши ссылку, которую хочешь сократить!"
+msgstr "Enter the link you want to shorten!"
+
+#: bot.py:200
+msgid "Для начала, напиши почту, с которой регистрировал свой аккаунт!"
+msgstr "To get started, enter the email you used to register your account!"
+
+#: bot.py:213
+msgid "Успешно! Теперь твой аккаунт отвязан от {email}"
+msgstr "Success! Your account is now unlinked from {email}"
+
+#: bot.py:218
+msgid "Твой аккаунт не был привязан к аккаунту сайта!"
+msgstr "Your account was not linked to the site account!"
+
+#: bot.py:235
+msgid "Не найдено не одной созданной тобой ссылки!"
+msgstr "Not a single link you created was found!"
+
+#: bot.py:247
+msgid "Выбери ссылку из списка:"
+msgstr "Select a link from the list:"
+
+#: bot.py:262
+msgid ""
+"Информация о ссылке:\n"
+"\n"
+"Сокращённая ссылка: {short_url}\n"
+"Оригинальная ссылка: {original_url}\n"
+"Дата создания: {created_at}"
+msgstr ""
+"Link info:\n"
+"\n"
+"Shortened link: {short_url}\n"
+"Original link: {original_url}\n"
+"Creation date: {created_at}\n"
+
+#: bot.py:271
+msgid "Удалить ссылку"
+msgstr "Delete link"
+
+#: bot.py:275 bot.py:299
+msgid "Информация об этой ссылке не найдена!"
+msgstr "Information on this link was not found!"
+
+#: bot.py:291
+msgid "Ссылка {original_url} успешно удалена!"
+msgstr "Link {original_url} successfully deleted!"
+
+#: bot.py:296
+msgid "У тебя нет доступа к удалению этой ссылки!"
+msgstr "You do not have access to delete this link!"
+
+#: bot.py:311
+msgid "Вернуться в меню"
+msgstr "Back to menu"
+
+#: web.py:195 web.py:243
+msgid "Ваш новый пароль"
+msgstr "Your new password"
+
+#: web.py:195 web.py:243
+msgid "Ваш новый пароль: {password}"
+msgstr "Your new password: {password}"
+
+#: web.py:197 web.py:245
+msgid "Пароль от вашего аккаунта был отправлен на {email}!"
+msgstr "Your account password has been sent to {email}!"
+
+#: web.py:249
+msgid "Пользователя с таким email не существует!"
+msgstr "There is no user with this email!"
+
+#: web.py:295
+msgid "Превышен лимит созданных ссылок! Войди в аккаунт, чтобы увеличить лимит!"
+msgstr ""
+"The limit of created links has been exceeded! Login to increase your "
+"limit!"
+
+#: web.py:315
+msgid ""
+"Ссылка успешно сокращена!\n"
+"<a href=\"{short_url}\">{short_url}</a>"
+msgstr ""
+"Link successfully shortened!\n"
+"<a href=\"{short_url}\">{short_url}</a>"
+
+#: web.py:336
+msgid "Ссылка успешно удалена!"
+msgstr "Link successfully removed!"
+
+#: web.py:358
+msgid "Telegram успешно отвязан!"
+msgstr "Telegram successfully unlinked!"
+
+#: templates/base.html:31
+#, python-format
+msgid "%(user_email)s"
+msgstr "%(user_email)s"
+
+#: templates/base.html:33
+msgid "Выйти"
+msgstr "Log out"
+
+#: templates/base.html:36
+msgid "Отвязать Telegram"
+msgstr "Unlink Telegram"
+
+#: templates/base.html:38
+msgid "Привязать Telegram"
+msgstr "Link Telegram"
+
+#: templates/base.html:41 templates/login.html:25 templates/register.html:24
+msgid "Войти"
+msgstr "Log in"
+
+#: templates/index.html:4 templates/index.html:8
+msgid "Сокращение ссылок"
+msgstr "Link shortener"
+
+#: templates/index.html:13
+msgid "Введите вашу ссылку:"
+msgstr "Enter your link:"
+
+#: templates/index.html:16
+msgid "Выберите домен:"
+msgstr "Select domain:"
+
+#: templates/index.html:24
+msgid "Сократить"
+msgstr "Shorten"
+
+#: templates/index.html:51
+#, python-format
+msgid "%(links_amount)s / %(links_limit)s созданных ссылок"
+msgstr "%(links_amount)s / %(links_limit)s shortened links"
+
+#: templates/index.html:55
+msgid "Ссылка скопирована в буфер обмена"
+msgstr "The link copied to clipboard"
+
+#: templates/login.html:4 templates/login.html:8
+msgid "Вход"
+msgstr "Log in"
+
+#: templates/login.html:28 templates/reset_password.html:24
+msgid "Нет аккаунта?"
+msgstr "Don't have an account?"
+
+#: templates/login.html:28 templates/register.html:21
+#: templates/reset_password.html:24
+msgid "Зарегистрироваться"
+msgstr "Register"
+
+#: templates/login.html:29
+msgid "Забыли пароль?"
+msgstr "Forgot your password?"
+
+#: templates/login.html:29
+msgid "Сбросить пароль"
+msgstr "Reset password"
+
+#: templates/register.html:4 templates/register.html:8
+msgid "Регистрация"
+msgstr "Register"
+
+#: templates/register.html:24
+msgid "Уже есть аккаунт?"
+msgstr "Already have an account?"
+
+#: templates/reset_password.html:4 templates/reset_password.html:8
+msgid "Сброс пароля"
+msgstr "Reset password"
+
+#: templates/reset_password.html:21
+msgid "Сбросить"
+msgstr "Reset"
+

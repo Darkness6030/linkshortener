@@ -1,0 +1,253 @@
+body {
+    font-family: Arial,sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 50px 0 0;
+    min-height: 100%;
+    background: linear-gradient(to bottom,#0f2027,#203a43,#2c5364);
+    background-attachment: fixed;
+    color: #fff
+}
+
+h2 {
+    color: #66c3ff
+}
+
+button {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 4px
+}
+
+button:disabled:hover {
+    background-color: #4a6572
+}
+
+ul {
+    list-style-type: none;
+    padding: 0
+}
+
+li {
+    background-color: #112d4e;
+    color: #dbe2ef;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px
+}
+
+a {
+    color: #39a9db
+}
+
+.block {
+    padding: 10px;
+    margin: 20px auto;
+    border-radius: 6px;
+    max-width: 300px
+}
+
+#copy-popup,hr {
+    background-color: #1c3949
+}
+
+hr {
+    border: 0;
+    height: 1px
+}
+
+.main-form {
+    padding: 20px;
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.domains-block {
+    display: flex;
+    justify-content: space-around
+}
+
+.domains-block input[type=radio] {
+    margin-left: 24px;
+    margin-right: 4px;
+    width: 18px;
+    height: 18px;
+    background-color: #12232e;
+    border: 1px solid #1c3949
+}
+
+.link-block,.link-blocks {
+    display: flex;
+    flex-direction: column;
+    padding: 10px
+}
+
+.link-blocks {
+    align-items: center;
+    margin: auto
+}
+
+.link-block {
+    width: 240px;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+    border-radius: 8px
+}
+
+.link-block a {
+    display: block;
+    margin-bottom: 0;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 240px;
+    width: 100%
+}
+
+.link-block form {
+    justify-content: center
+}
+
+.link-block .button-container {
+    width: 100%;
+    justify-content: center;
+    margin-top: 10px
+}
+
+.floating-menu,.link-block .button-container,.link-block form,.link-button {
+    display: flex;
+    align-items: center
+}
+
+.link-button {
+    margin: 0 4px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    justify-content: center
+}
+
+.floating-menu {
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 30px;
+    padding: 10px 20px;
+    z-index: 1000
+}
+
+.floating-menu .logo {
+    float: left
+}
+
+.floating-menu .logo img {
+    height: 30px
+}
+
+.floating-menu .user {
+    float: right
+}
+
+#copy-popup {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 1000;
+    color: #fff
+}
+
+button,input,label,select {
+    margin: 10px 0
+}
+
+label {
+    color: #fff
+}
+
+input,select {
+    padding: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #12232e;
+    border: 1px solid #1c3949;
+    border-radius: 4px;
+    color: #fff
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: 0;
+    cursor: pointer
+}
+
+button:hover {
+    background-color: #0056b3
+}
+
+button:disabled {
+    background-color: #4a6572;
+    color: #fff;
+    cursor: not-allowed
+}
+
+.block,.link-block,.main-form {
+    background-color: #1c3949;
+    border: 1px solid #1c3949;
+    box-shadow: 0 4px 8px rgba(0,0,0,.3)
+}
+
+.link {
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%
+}
+
+a:hover {
+    text-decoration: underline
+}
+
+.link-button {
+    background-color: #1c3949;
+    border: 0;
+    color: #fff
+}
+
+.link-button:hover {
+    background-color: #0f2027
+}
+
+.original-link {
+    color: #7f8c8d
+}
+
+.floating-menu {
+    background-color: #334e68
+}
+
+.floating-menu .logo img,.floating-menu .user a {
+    color: #fff
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active  {
+    -webkit-box-shadow: 0 0 0 30px #12232e inset !important;
+    -webkit-text-fill-color: #fff !important;
+}
